@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250">
+  <defs>
+    <clipPath id="card"><rect x="0" y="0" width="880" height="250" rx="14"/></clipPath>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="55"/>
+    </filter>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1e2e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#1e1e2e" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="880" height="250" fill="#1e1e2e"/>
+    <g filter="url(#blur)"><ellipse cx="120" cy="200" rx="260" ry="140" fill="#fab387" opacity="0.26"><animate attributeName="cx" values="120;150;120" dur="16s" repeatCount="indefinite"/></ellipse><ellipse cx="300" cy="40" rx="240" ry="130" fill="#eba0ac" opacity="0.28"><animate attributeName="cx" values="300;260;300" dur="19s" repeatCount="indefinite"/></ellipse><ellipse cx="560" cy="210" rx="280" ry="150" fill="#f9e2af" opacity="0.16"><animate attributeName="cx" values="560;600;560" dur="22s" repeatCount="indefinite"/></ellipse><ellipse cx="720" cy="50" rx="240" ry="130" fill="#f5c2e7" opacity="0.18"><animate attributeName="cy" values="50;75;50" dur="15s" repeatCount="indefinite"/></ellipse><ellipse cx="450" cy="110" rx="210" ry="120" fill="#cba6f7" opacity="0.2"><animate attributeName="cy" values="110;85;110" dur="18s" repeatCount="indefinite"/></ellipse></g>
+    <rect width="880" height="250" fill="url(#fade)"/>
+
+    <text x="440.0" y="92" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#cdd6f4">npv12</text>
+    <text x="440.0" y="124" text-anchor="middle" font-size="15" fill="#a6adc8" opacity="0.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">backend engineer · python / go / typescript</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><text x="88.0" y="180" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#cdd6f4">4,702</text><text x="88.0" y="196" text-anchor="middle" font-size="8" letter-spacing="1.4" fill="#7f849c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">CONTRIBUTIONS</text><text x="264.0" y="180" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#cdd6f4">429</text><text x="264.0" y="196" text-anchor="middle" font-size="8" letter-spacing="1.4" fill="#7f849c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">COMMITS</text><text x="440.0" y="180" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#cdd6f4">70</text><text x="440.0" y="196" text-anchor="middle" font-size="8" letter-spacing="1.4" fill="#7f849c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">PULL REQUESTS</text><text x="616.0" y="180" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#cdd6f4">18</text><text x="616.0" y="196" text-anchor="middle" font-size="8" letter-spacing="1.4" fill="#7f849c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">STARS</text><text x="792.0" y="180" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#cdd6f4">28</text><text x="792.0" y="196" text-anchor="middle" font-size="8" letter-spacing="1.4" fill="#7f849c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">PUBLIC REPOS</text></g>
+
+    <line x1="46" y1="210" x2="834" y2="210" stroke="#45475a" stroke-width="0.8" opacity="0.7"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><circle cx="168.1" cy="230" r="5" fill="#74c7ec"/><text x="179.1" y="234" font-size="12.5" fill="#a6adc8">TypeScript 10</text><circle cx="303.9" cy="230" r="5" fill="#89b4fa"/><text x="314.9" y="234" font-size="12.5" fill="#a6adc8">Python 5</text><circle cx="402.2" cy="230" r="5" fill="#f9e2af"/><text x="413.2" y="234" font-size="12.5" fill="#a6adc8">JavaScript 5</text><circle cx="530.5" cy="230" r="5" fill="#a6e3a1"/><text x="541.5" y="234" font-size="12.5" fill="#a6adc8">Shell 3</text><circle cx="621.2" cy="230" r="5" fill="#9399b2"/><text x="632.2" y="234" font-size="12.5" fill="#a6adc8">C 2</text><circle cx="681.8" cy="230" r="5" fill="#94e2d5"/><text x="692.8" y="234" font-size="12.5" fill="#a6adc8">Go 1</text></g>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="249" rx="14" fill="none" stroke="#45475a"/>
+</svg>
